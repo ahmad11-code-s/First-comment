@@ -1,0 +1,41 @@
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background: #05deee;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 500px;
+  background: rgb(255, 254, 255);
+  padding: 20px;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 15px;
+  background: #e20505;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f80606f1;
+}
+
+.comment-box {
+  background: #047cf3;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 5px;
+}
